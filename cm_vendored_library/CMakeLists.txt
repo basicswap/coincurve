@@ -8,17 +8,17 @@ if (PROJECT_IGNORE_SYSTEM_LIB OR NOT VENDORED_AS_SYSTEM_LIB_FOUND)
 
     # Set ULR based upon CMake definitions
     if (NOT VENDORED_UPSTREAM_URL)
-        set(VENDORED_UPSTREAM_URL "https://github.com/basicswap/secp256k1/archive")
+        set(VENDORED_UPSTREAM_URL "https://github.com/gogoex/secp256k1/archive")
     endif()
 
     if (NOT VENDORED_UPSTREAM_REF)
        message(STATUS "VENDORED_UPSTREAM_REF not set, using default value.")
-       set(VENDORED_UPSTREAM_REF "e3b48368345594ab0417cac614ec2e8ef4c12a9f")
+       set(VENDORED_UPSTREAM_REF "6918a52de5de527b3eabd16a9bf5c68841f8b607")
     endif()
 
     if (NOT VENDORED_UPSTREAM_SHA)
         message(STATUS "VENDORED_UPSTREAM_SHA not set, using default value.")
-        set(VENDORED_UPSTREAM_SHA "02487a26afd49f8e0ddad645915e34125a3acc3058d0004418ce0f54fef58ec6")
+        set(VENDORED_UPSTREAM_SHA "1789f9341dbd6207ac9aa8fcbb404dc8bb8984d90ed52e500f5b01f2f4cb7c38")
     endif()
 
     if (NOT CMAKE_BUILD_TYPE)
